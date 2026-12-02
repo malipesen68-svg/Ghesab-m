@@ -1,0 +1,13 @@
+
+{
+  "expo": {
+    "name": "GG Hesabım",
+    "slug": "gg-hesabim",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.malipesen68.gghesabim"
+    }
+  }
+}
